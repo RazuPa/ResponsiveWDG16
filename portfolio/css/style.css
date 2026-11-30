@@ -514,7 +514,7 @@ textarea:focus-visible {
 
 /* JS target: menu-toggle */
 
-.menu__toggle__Projects {
+.menu__toggle--projects {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -533,7 +533,7 @@ textarea:focus-visible {
   list-style: none;
 }
 
-.resume-section__toggle__projects {
+.resume-section__toggle--projects {
   margin-bottom: 20px;
   padding: 15px;
   background-color: #263b52;
@@ -543,18 +543,18 @@ textarea:focus-visible {
   cursor: pointer;
 }
 
-.menu__list__Projects {
+.menu__list--projects {
   padding: 0;
   list-style: none;
 }
 
-.menu__item__Projects {
+.menu__item--projects {
   width: 100%;
 }
 
 /* JS target: menu-panel */
 
-.menu__nav__Projects {
+.menu__nav--projects {
   max-width: 100%;
   padding: 15px;
   background-color: #0f1d2f;
@@ -562,11 +562,11 @@ textarea:focus-visible {
   border-radius: 8px;
 }
 
-.label__Projects {
+.label__projects {
   font-size: 24px;
 }
 
-.img__Projects {
+.img__projects {
   max-width: 100%;
   height: auto;
   object-fit: contain;
