@@ -1,1 +1,0 @@
-# ResponsiveWDG16
