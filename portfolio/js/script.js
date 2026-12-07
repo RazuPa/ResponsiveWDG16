@@ -5,7 +5,8 @@ const navigationMenus = document.querySelectorAll(
     '[data-js-action="dismiss-menu"]'
 );
 
-navigationMenus.forEach((menu) => {
+navigationMenus.forEach(initDissmenu);
+function initDissmenu(menu) {
     const toggle = menu.querySelector(
         '[data-js-target="menu-toggle"]'
     );
@@ -36,7 +37,7 @@ navigationMenus.forEach((menu) => {
             toggle.focus();
         }
     });
-});
+}
 
 /* Hitta meddelandefältet och platsen där antalet ska visas. */
 const messageInput = document.querySelector(

@@ -83,7 +83,8 @@ textarea:focus-visible {
 
 /* JS action: dismiss-menu */
 
-.menu {
+.menu,
+.extra-card {
   position: relative;
   flex-shrink: 0;
 }
@@ -514,7 +515,16 @@ textarea:focus-visible {
 
 /* JS target: menu-toggle */
 
-.menu__toggle--projects {
+.extra-group__title {
+  display: inline;
+  font-size: 22px;
+}
+
+.extra-group {
+    margin-bottom: 20px;
+}
+
+.extra-card__toggle {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -533,7 +543,7 @@ textarea:focus-visible {
   list-style: none;
 }
 
-.resume-section__toggle--projects {
+.extra-group__toggle {
   margin-bottom: 20px;
   padding: 15px;
   background-color: #263b52;
@@ -543,18 +553,18 @@ textarea:focus-visible {
   cursor: pointer;
 }
 
-.menu__list--projects {
+.extra-card__details-list {
   padding: 0;
   list-style: none;
 }
 
-.menu__item--projects {
+.extra-card__detail {
   width: 100%;
 }
 
 /* JS target: menu-panel */
 
-.menu__nav--projects {
+.extra-card__panel {
   max-width: 100%;
   padding: 15px;
   background-color: #0f1d2f;
@@ -562,11 +572,11 @@ textarea:focus-visible {
   border-radius: 8px;
 }
 
-.label__projects {
+.extra-card-title {
   font-size: 24px;
 }
 
-.img__projects {
+.extra-card__image {
   max-width: 100%;
   height: auto;
   object-fit: contain;
