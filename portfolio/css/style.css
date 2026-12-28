@@ -799,7 +799,11 @@ textarea:focus-visible {
   /* Projects */
 
   .projects {
-    gap: 16px;
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+}
+
   }
 
   .projects__heading {
@@ -829,7 +833,7 @@ textarea:focus-visible {
   .project-card__toggle-text {
     font-size: 14px;
   }
-}
+  
 
 /* 14. Reduced motion */
 
